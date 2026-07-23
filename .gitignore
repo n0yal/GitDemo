@@ -1,0 +1,7 @@
+#To ignore the log file created
+*.log
+
+
+
+# To ignore the log direcotry
+log/
